@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Modelo do MediaPipe: baixado sozinho na primeira execução (~7 MB)
+models/*.task
+
+# Índice local de ferramenta de código (não é parte do projeto)
+.codegraph/
+
+# Arquivos do Claude: nunca vão pro git
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# Segredos e chaves
+.env
+*.env
+cloud-keys.env
+
+# Sistema
+Thumbs.db
+.DS_Store

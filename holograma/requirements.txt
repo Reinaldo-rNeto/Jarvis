@@ -1,0 +1,10 @@
+mediapipe>=0.10.30
+opencv-python
+python-osc
+Pillow
+
+# opcional -- só necessário com --ndi-out (ver ndi_out.py), pra mandar o
+# vídeo da webcam pro TouchDesigner via NDI em vez do TD tentar abrir a
+# câmera direto (resolve o conflito de câmera compartilhada). Sem essa
+# flag, hand_osc.py roda normalmente mesmo sem esse pacote instalado.
+# ndi-python

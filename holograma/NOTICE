@@ -1,0 +1,13 @@
+Jarvis Holograma
+Copyright 2026 Reinaldo Rodrigues
+
+Este produto inclui software desenvolvido por Reinaldo Rodrigues
+(github.com/Reinaldo-rNeto), licenciado sob Apache License 2.0 (ver LICENSE).
+
+Dependências e referências (cada uma sob a sua própria licença):
+- MediaPipe (Google) - rastreamento de mão - Apache 2.0
+- OpenCV, python-osc, Pillow - ver os respectivos projetos
+- Retrolens (syahdanfx) - apenas inspiração de ideia, sem código copiado
+- OpenJarvis (open-jarvis, Stanford) e OpenUltron (codeWithNitish01) -
+  referência de arquitetura. Se algum trecho deles for portado pra cá,
+  manter o aviso de copyright e o NOTICE originais.

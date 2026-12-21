@@ -1,0 +1,20 @@
+# segredos - nunca versionar
+.env
+*.key
+config/config.toml
+
+# TouchDesigner - arquivos temporários/cache
+*.toe.backup*
+Backup/
+
+# SO / editor
+Thumbs.db
+.DS_Store
+.vscode/
+
+# Python - cache/bytecode
+__pycache__/
+*.pyc
+
+# modelos baixados automaticamente (MediaPipe) - grandes, recriados sozinhos
+holograma/models/
